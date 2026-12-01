@@ -2,6 +2,8 @@
 
 Pokopia 啃果虫苹果屋的逐层建造教程网页。
 
+**网页地址：** https://daisukez665.github.io/Applin-apple-house/
+
 ## 功能
 
 - 果身 21 层逐格图，每层标出红、橙方块数量
@@ -13,7 +15,11 @@ Pokopia 啃果虫苹果屋的逐层建造教程网页。
 
 ## 使用
 
-打开网页即可，手机和电脑都能用。
+打开 [网页](https://daisukez665.github.io/Applin-apple-house/) 即可。
+
+## 注意
+
+本教程只做了苹果的外部形状。方块之间的空隙需要根据需要自行填补，建议多备一些方块。
 
 ## 致谢
 
@@ -21,14 +27,6 @@ Pokopia 啃果虫苹果屋的逐层建造教程网页。
 
 ## 参观
 
-云岛地址：**D5VBY4X7**，用“神秘的护目镜”访问。苹果屋在云岛地图的右下角（东南方）。
+云岛地址：D5VBY4X7，用“神秘的护目镜”访问。苹果屋在云岛地图的右下角（东南方）。
 
 Pokémon 及相关名称归其各自权利人所有。本项目为非官方粉丝作品。
-
----
-
-# Applin Apple House Build Guide
-
-A layer by layer build guide for the Applin apple house in Pokopia. It shows all 21 body layers as grids, block counts per layer, a cutaway dollhouse mode and a material list. Original design by [嘉美尤](https://www.xiaohongshu.com/discovery/item/6afb17d6000000002b03d339) on Xiaohongshu. See it in game at cloud island D5VBY4X7, in the southeast corner of the map.
-
-This is an unofficial fan project. Pokémon and related names belong to their respective owners.
