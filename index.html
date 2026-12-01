@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pokopia 啃果虫苹果屋分层建造教程，含逐层格子图、材料统计和娃娃屋模式。">
+<title>啃果虫苹果屋 建造教程</title>
+<style>
+:root{--bg:#17181b;--card:#222429;--line:#33363d;--txt:#ecebe7;--mut:#9a9da5;--R:#e23b3b;--O:#f39a3c;--G:#8fd16a;--K:#2b2d33;--acc:#8fd16a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 -apple-system,"PingFang SC","Noto Sans SC",sans-serif;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:560px;margin:0 auto;padding:14px 12px 40px}
+h1{font-size:20px;margin:4px 0 2px}.sub{color:var(--mut);font-size:13px;margin-bottom:12px}
+.tabs{display:flex;gap:6px;margin-bottom:12px}.tabs button{flex:1;padding:9px 0;white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:10px;font-size:14px}
+.tabs button.on{color:var(--bg);background:var(--acc);border-color:var(--acc);font-weight:600}
+.card{background:var(--card);border-radius:14px;padding:12px;margin-bottom:12px}
+.nav{display:flex;align-items:center;gap:8px}.nav button{width:56px;height:48px;border-radius:12px;border:0;background:#30333a;color:var(--txt);font-size:22px}
+.lvl{flex:1;text-align:center}.lvl b{font-size:28px}.lvl small{display:block;color:var(--mut);font-size:12px}
+.counts{display:flex;gap:12px;justify-content:center;margin:8px 0 4px;font-size:14px;flex-wrap:wrap}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+.grid{display:grid;gap:1px;background:#2a2c31;padding:1px;border-radius:6px;margin:8px auto 0;touch-action:manipulation;width:100%;aspect-ratio:1}
+.c{background:#1c1d21;position:relative}
+.c.v5{box-shadow:inset 1px 0 0 #3c3f47}.c.h5{box-shadow:inset 0 1px 0 #3c3f47}.c.v5.h5{box-shadow:inset 1px 1px 0 #3c3f47}
+.c.ctr{background:#26282e}
+.c.R{background:var(--R)}.c.O{background:var(--O)}.c.G{background:var(--G)}.c.K{background:#45474f;outline:1px solid #777}
+.c.F{background:#d9c7a3}
+.c.cutR{background:rgba(226,59,59,.16)}.c.cutO{background:rgba(243,154,60,.16)}
+.seg{display:flex;gap:6px;margin-top:8px}.seg button{flex:1;padding:8px 0;border-radius:10px;border:1px solid var(--line);background:#2a2c31;color:var(--mut);font-size:13px}
+.seg button.on{background:#3d5a32;color:#e6f6dc;border-color:#5d8a4a}
+select{background:#2a2c31;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:5px 6px;font-size:14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;font-size:14px}
+.c.ghost{background:rgba(255,255,255,.13)}
+.c.done{opacity:.28}
+.opts{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}
+.opts label{display:flex;align-items:center;gap:5px}
+.bar{height:8px;background:#30333a;border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc)}
+.btn{display:block;width:100%;padding:11px;border:0;border-radius:12px;background:#30333a;color:var(--txt);font-size:15px;margin-top:10px}
+.btn.ok{background:var(--acc);color:var(--bg);font-weight:600}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.dots span{width:30px;height:26px;border-radius:7px;background:#30333a;font-size:12px;display:flex;align-items:center;justify-content:center;color:var(--mut)}
+.dots span.d{background:#3d5a32;color:#cfeec0}.dots span.cur{outline:2px solid var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:7px 4px;border-bottom:1px solid var(--line)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+p,li{color:#d6d5d0}ul{padding-left:18px;margin:6px 0}.note{font-size:13px;color:var(--mut)}
+h2{font-size:16px;margin:0 0 6px}
+</style></head><body><div class="wrap">
+<h1>啃果虫苹果屋 · 建造教程</h1>
+<div class="sub">果身 25×25，共 21 层。逐层格子图、材料统计、娃娃屋模式。</div>
+<div class="tabs"><button data-t="intro" class="on">教程</button><button data-t="body">果身分层</button><button data-t="leaf">叶子</button><button data-t="mat">材料</button></div>
+
+<section id="intro">
+<div class="card"><h2>建前须知</h2><ul>
+<li>果身占地 25×25，共 21 层，从下往上一层一层搭。</li>
+<li>材料是简约地板，按图染成红、橙、黄绿、黑四种颜色。</li>
+<li>叶子有两种做法：正向的整体高 34，斜 45° 的整体高 36。本页只有正向叶子的逐格图。</li>
+<li>图纸只画了外壳。层和层之间会有缝，要自己补。</li>
+</ul></div>
+<div class="card"><h2>步骤</h2><ol style="padding-left:20px;margin:6px 0">
+<li><b>备料</b>：先看“材料”页，按数量多备一些，补缝也要用。</li>
+<li><b>定中心</b>：第 1 层是实心底座。先找好中心格，再从中心往外数。</li>
+<li><b>逐层搭果身</b>：在“果身分层”页一层一层看。浅灰格是下面一层的位置，用来对齐。放好一块可以点一下做标记。</li>
+<li><b>补缝</b>：每搭几层就检查一次，把层间的缝补上。</li>
+<li><b>装叶子</b>：叶子 1 格厚，立在果身顶部中心那一排。</li>
+<li><b>点睛</b>：眼睛高光可以用木转角柱或铁转角柱染白，也可以用贴墙开关。</li>
+</ol></div>
+<div class="card"><h2>娃娃屋玩法</h2><p style="margin:0">在“果身分层”页打开娃娃屋模式，可以切掉四分之一，看到里面。还能选一层加楼板。材料数会自动重算。切开以后内壁和切口都看得到，那里的缝也要补。</p></div>
+<div class="card"><h2>来云岛参观</h2><p style="margin:0">云岛地址：<b style="font-size:17px;letter-spacing:1px">D5VBY4X7</b><br>用“神秘的护目镜”访问。苹果屋在云岛地图的右下角（东南方）。</p></div>
+<div class="card"><h2>原作者</h2><p style="margin:0">图纸来自小红书 <a href="https://www.xiaohongshu.com/discovery/item/6afb17d6000000002b03d339" style="color:var(--acc)">嘉美尤</a> 的分享《pokopia｜啃果虫图纸分享》。</p></div>
+<div class="card note">进度和标记只存在你自己的浏览器里，换设备不会同步。</div>
+</section>
+
+<section id="body" hidden>
+<div class="card">
+ <div class="row" style="margin-top:0"><b>娃娃屋模式（切掉四分之一）</b><input type="checkbox" id="dh" style="width:22px;height:22px"></div>
+ <div id="dhopt" hidden>
+  <div class="note" style="margin-top:6px">切掉哪一角（俯视图方向）：</div>
+  <div class="seg" id="quad"><button data-q="0">左上</button><button data-q="1">右上</button><button data-q="2">左下</button><button data-q="3" class="on">右下</button></div>
+  <div class="row"><span>加一层楼板</span><select id="fl"></select></div>
+  <div class="note" style="margin-top:6px">中心那一排和那一列保留，叶子不受影响。切掉的格子淡色显示，不用放。楼板（米色）是那一层圈内的所有空格，颜色和方块自己定。</div>
+ </div>
+</div>
+<div class="card">
+ <div class="nav"><button id="prev">‹</button><div class="lvl"><b id="ln">1</b> / 21 层<small id="lhint"></small></div><button id="next">›</button></div>
+ <div class="counts" id="cnt"></div>
+ <div class="grid" id="g"></div>
+ <div class="opts"><label><input type="checkbox" id="gh" checked>显示下面一层虚影</label><label><input type="checkbox" id="hid">隐藏已放的格</label></div>
+ <button class="btn ok" id="fin">本层完成 ✓</button>
+ <button class="btn" id="clr">清除本层标记</button>
+</div>
+<div class="card"><h2>总进度 <span id="pp" class="note"></span></h2><div class="bar"><i id="pb"></i></div><div class="dots" id="dots"></div></div>
+<div class="card note">深色粗线每 5 格一条，中心十字格颜色略浅，方便从中心往外数。虚影是下面一层的位置，用来对齐。</div>
+</section>
+
+<section id="leaf" hidden>
+<div class="card">
+ <h2>正向叶子：正面图</h2>
+ <div class="counts"><span><i class="sw" style="background:var(--G)"></i>黄绿 156</span><span><i class="sw" style="background:#45474f"></i>黑（眼睛）4</span></div>
+ <div class="grid" id="lg"></div>
+ <p class="note">这是从正面看的样子，厚度只有 1 格，立在果身中心那一排上。叶子 15 格高，正向做法整体高 34，所以最下面一行（3 格）落在第 20 层。具体对位以原图第 14 页的俯视衔接图为准。</p>
+</div>
+<div class="card note">斜 45° 做法（整体高 36）是 12 根斜排的柱子，高度各不相同，要补缝。原图里没有逐格图，这里没做，请看原图第 11 到 13 页。</div>
+</section>
+
+<section id="mat" hidden>
+<div class="card"><h2>方块用量（只算图纸上的外壳）</h2>
+<table>
+<tr><td><i class="sw" style="background:var(--R)"></i>简约地板 · 染红</td><td class="n" id="tR">1565</td></tr>
+<tr><td><i class="sw" style="background:var(--O)"></i>简约地板 · 染橙</td><td class="n" id="tO">385</td></tr>
+<tr><td><i class="sw" style="background:var(--G)"></i>简约地板 · 染黄绿（正向叶子）</td><td class="n">156</td></tr>
+<tr><td><i class="sw" style="background:#45474f"></i>简约地板 · 染黑（眼睛）</td><td class="n">4</td></tr>
+<tr id="trF" hidden><td><i class="sw" style="background:#d9c7a3"></i>楼板（自选方块）</td><td class="n" id="tF">0</td></tr>
+</table>
+<p class="note"><span id="tT">果身合计 1950 块。</span>补缝用的方块另算，建议多备一些。</p></div>
+<div class="card"><h2>作者提醒</h2><ul>
+<li>图纸没有严格填充。按图摆完，层与层之间会有缝，要自己补。可以用同色方块，也可以用废料方块（边角可能有小瑕疵）。</li>
+<li>斜叶子的缝用贴墙的透明无框玻璃窗补，两面都要补。作者用的是染黑玻璃窗。</li>
+<li>眼睛高光：木转角柱或铁转角柱染白，或者用贴墙开关。</li>
+<li>娃娃屋版里面会被看到，所以层间的缝在切口和内壁也要补，外壳只有 1 格厚，切面会比较薄。</li>
+<li>果身顶部原本还有一种颜色，作者统一做成了红色。</li>
+</ul></div>
+</section>
+<footer class="note" style="text-align:center;margin-top:18px">原设计：小红书 <a href="https://www.xiaohongshu.com/discovery/item/6afb17d6000000002b03d339" style="color:var(--acc)">嘉美尤</a>。本页按原图纸整理成逐格图，仅供玩家参考。<br>Pokémon 及相关名称归其各自权利人所有，本页为非官方粉丝作品。</footer>
+</div>
+<script>
+const B=[[".........................",".........................",".........................",".........................",".........................",".........................","..........OOOOO..........",".......OOOOOOOOOOO.......",".......OOOOOOOOOOO.......",".......OOOOOOOOOOO.......","......OOOOOOOOOOOOO......","......OOOOOOOOOOOOO......","......OOOOOOOOOOOOO......","......OOOOOOOOOOOOO......","......OOOOOOOOOOOOO......",".......OOOOOOOOOOO.......",".......OOOOOOOOOOO.......",".......OOOOOOOOOOO.......","..........OOOOO..........",".........................",".........................",".........................",".........................",".........................","........................."],[".........................",".........................",".........................",".........................","..........OOOOO..........",".......OOOOOOOOOOO.......","......OOOO.....OOOO......",".....OO...........OO.....",".....OO...........OO.....",".....OO...........OO.....","....OO.............OO....","....OO.............OO....","....OO.............OO....","....OO.............OO....","....OO.............OO....",".....OO...........OO.....",".....OO...........OO.....",".....OO...........OO.....","......OOOO.....OOOO......",".......OOOOOOOOOOO.......","..........OOOOO..........",".........................",".........................",".........................","........................."],[".........................",".........................",".........................","..........OOOOO..........","........OOOOOOOOO........","......OO.........OO......",".....O.............O.....",".....O.............O.....","....O...............O....","....O...............O....","...OO...............OO...","...OO...............OO...","...OO...............OO...","...OO...............OO...","...OO...............OO...","....O...............O....","....O...............O....",".....O.............O.....",".....O.............O.....","......OO.........OO......","........OOOOOOOOO........","..........OOOOO..........",".........................",".........................","........................."],[".........................",".........................",".........................",".........OOOOOOO.........","......OOO.......OOO......",".....O.............O.....","....O...............O....","....O...............O....","....O...............O....","...O.................O...","...O.................O...","...O.................O...","...O.................O...","...O.................O...","...O.................O...","...O.................O...","....O...............O....","....O...............O....","....O...............O....",".....O.............O.....","......OOO.......OOO......",".........OOOOOOO.........",".........................",".........................","........................."],[".........................",".........................",".........RRRRRRR.........",".......OORRRRRRROO.......",".....RO...........OR.....","....R...............R....","....R...............R....","...R.................R...","...R.................R...","..RR.................RR..","..RR.................RR..","..OR.................RO..","..OR.................RO..","..OR.................RO..","..RR.................RR..","..RR.................RR..","...R.................R...","...R.................R...","....R...............R....","....R...............R....",".....RO...........OR.....",".......OORRRRRRROO.......",".........RRRRRRR.........",".........................","........................."],[".........................",".........................","........RRRRRRRRR........","......RO.........OR......",".....R.............R.....","....R...............R....","...R.................R...","...R.................R...","..R...................R..","..R...................R..","..R...................R..","..R...................R..","..O...................O..","..R...................R..","..R...................R..","..R...................R..","..R...................R..","...R.................R...","...R.................R...","....R...............R....",".....R.............R.....","......RO.........OR......","........RRRRRRRRR........",".........................","........................."],[".........................",".........RRRRRRR.........",".......RRRRRRRRRRR.......","......R...........R......","....RR.............RR....","....R...............R....","...R.................R...","..R...................R..","..R...................R..",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.","..R...................R..","..R...................R..","...R.................R...","....R...............R....","....RR.............RR....","......R...........R......",".......RRRRRRRRRRR.......",".........RRRRRRR.........","........................."],[".........................","........RRRRRRRRR........","......RR.........RR......",".....R.............R.....","....R...............R....","...R.................R...","..R...................R..","..R...................R..",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.","..R...................R..","..R...................R..","...R.................R...","....R...............R....",".....R.............R.....","......RR.........RR......","........RRRRRRRRR........","........................."],[".........................","........RRRRRRRRR........",".....RRR.........RRR.....","....RR.............RR....","...RR...............RR...","..RR.................RR..","..R...................R..","..R...................R..",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.","..R...................R..","..R...................R..","..RR.................RR..","...RR...............RR...","....RR.............RR....",".....RRR.........RRR.....","........RRRRRRRRR........","........................."],[".........................",".......RRRRRRRRRRR.......",".....RRR.........RRR.....","....RR.............RR....","...R.................R...","..RR.................RR..","..R...................R..",".RR...................RR.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".RR...................RR.","..R...................R..","..RR.................RR..","...R.................R...","....RR.............RR....",".....RRR.........RRR.....",".......RRRRRRRRRRR.......","........................."],[".........RRRRRRR.........","......RRRRRRRRRRRRR......","....RR.............RR....","...RR...............RR...","..RR.................RR..","..R...................R..",".R.....................R.",".R.....................R.",".R.....................R.","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR",".R.....................R.",".R.....................R.",".R.....................R.","..R...................R..","..RR.................RR..","...RR...............RR...","....RR.............RR....","......RRRRRRRRRRRRR......",".........RRRRRRR........."],["........RRRRRRRRR........","......RR.........RR......","....RR.............RR....","...RR...............RR...","..RR.................RR..","..R...................R..",".R.....................R.",".R.....................R.","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R",".R.....................R.",".R.....................R.","..R...................R..","..RR.................RR..","...RR...............RR...","....RR.............RR....","......RR.........RR......","........RRRRRRRRR........"],["........RRRRRRRRR........","......RR.........RR......","....RR.............RR....","...RR...............RR...","..RR.................RR..","..R...................R..",".R.....................R.",".R.....................R.","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R","R.......................R",".R.....................R.",".R.....................R.","..R...................R..","..RR.................RR..","...RR...............RR...","....RR.............RR....","......RR.........RR......","........RRRRRRRRR........"],[".........RRRRRRR.........",".......RRRRRRRRRRR.......",".....RRR.........RRR.....","...RRR.............RRR...","...R.................R...","..RR.................RR..","..R...................R..",".RR...................RR.",".R.....................R.","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR","RR.....................RR",".R.....................R.",".RR...................RR.","..R...................R..","..RR.................RR..","...R.................R...","...RRR.............RRR...",".....RRR.........RRR.....",".......RRRRRRRRRRR.......",".........RRRRRRR........."],[".........................","........RRRRRRRRR........",".....RRR.........RRR.....","....RR.............RR....","...R.................R...","..RR.................RR..","..R...................R..","..R...................R..",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.","..R...................R..","..R...................R..","..RR.................RR..","...R.................R...","....RR.............RR....",".....RRR.........RRR.....","........RRRRRRRRR........","........................."],[".........................","........RRRRRRRRR........","......RR.........RR......","....RR.............RR....","...R.................R...","...R.................R...","..R...................R..","..R...................R..",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.",".R.....................R.","..R...................R..","..R...................R..","...R.................R...","...R.................R...","....RR.............RR....","......RR.........RR......","........RRRRRRRRR........","........................."],[".........................","........RRRRRRRRR........",".......RRRRRRRRRRR.......",".....RR...........RR.....","....R...............R....","...R.................R...","...R.................R...","..R...................R..",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.",".RR...................RR.","..R...................R..","...R.................R...","...R.................R...","....R...............R....",".....RR...........RR.....",".......RRRRRRRRRRR.......","........RRRRRRRRR........","........................."],[".........................",".........................","........RRRRRRRRR........",".....RRRR.......RRRR.....","....RR.............RR....","...RR...............RR...","...R.................R...","...R.................R...","..RR.................RR..","..R...................R..","..R...................R..","..R...................R..","..R...................R..","..R...................R..","..R...................R..","..R...................R..","..RR.................RR..","...R.................R...","...R.................R...","...RR...............RR...","....RR.............RR....",".....RRRR.......RRRR.....","........RRRRRRRRR........",".........................","........................."],[".........................",".........................",".........RRRRRRR.........",".......RRRRRRRRRRR.......",".....RRR.........RRR.....","....RRR...........RRR....","....RR.............RR....","...RR...............RR...","...R.................R...","..RR.................RR..","..RR.................RR..","..RR........R........RR..","..RR.......RRR.......RR..","..RR........R........RR..","..RR.................RR..","..RR.................RR..","...R.................R...","...RR...............RR...","....RR.............RR....","....RRR...........RRR....",".....RRR.........RRR.....",".......RRRRRRRRRRR.......",".........RRRRRRR.........",".........................","........................."],[".........................",".........................",".........................",".........RRRRRRR.........","........RRRRRRRRR........","......RRRRRRRRRRRRR......",".....RRR.........RRR.....",".....RR...........RR.....","....RR.............RR....","...RRR.............RRR...","...RRR.....RRR.....RRR...","...RRR....RR.RR....RRR...","...RRR....R...R....RRR...","...RRR....RR.RR....RRR...","...RRR.....RRR.....RRR...","...RRR.............RRR...","....RR.............RR....",".....RR...........RR.....",".....RRR.........RRR.....","......RRRRRRRRRRRRR......","........RRRRRRRRR........",".........RRRRRRR.........",".........................",".........................","........................."],[".........................",".........................",".........................",".........................",".........................","..........RRRRR..........","........RRRRRRRRR........",".......RRRRRRRRRRR.......","......RRRRRRRRRRRRR......","......RRRRRRRRRRRRR......",".....RRRRRR...RRRRRR.....",".....RRRRR.....RRRRR.....",".....RRRRR.....RRRRR.....",".....RRRRR.....RRRRR.....",".....RRRRRR...RRRRRR.....","......RRRRRRRRRRRRR......","......RRRRRRRRRRRRR......",".......RRRRRRRRRRR.......","........RRRRRRRRR........","..........RRRRR..........",".........................",".........................",".........................",".........................","........................."]], LEAF=["...............GGGG...", "....GGG.......GGGGGG..", "...GGGGG.....GGGGGGG..", "..GGGGGG.....GGGGGGG..", "..GGGGGGG....GGGGGGG..", "..GGGGGGGG...GGKGGGG..", "..GGGGKGGG...GGKGGGG..", "...GGGKGGG..GGGGGGG...", "...GGGGGGGG.GGGGGGG...", "....GGGGGGG.GGGGGG....", ".....GGGGGGGGGGGG.....", ".......GGGGGGGGG......", "........GGGGGGG.......", ".........GGGGG........", "..........GGG........."];
+const N=25, C=12;
+let cur=0, st={};
+try{st=JSON.parse(localStorage.getItem('applin_st')||'{}')}catch(e){}
+st.marks=st.marks||{}; st.done=st.done||{};
+if(st.dh==null)st.dh=false; if(st.q==null)st.q=3; if(st.fl==null)st.fl=-1;
+// interior cells per layer: empty cells not reachable from the edge
+const INT=B.map(L=>{const out=new Set(),seen=new Set(),q=[];
+ for(let i=0;i<N;i++)for(const [r,c] of [[0,i],[N-1,i],[i,0],[i,N-1]])if(L[r][c]=='.'&&!seen.has(r*N+c)){seen.add(r*N+c);q.push([r,c])}
+ while(q.length){const [r,c]=q.pop();for(const [dr,dc] of [[1,0],[-1,0],[0,1],[0,-1]]){const R=r+dr,Cc=c+dc;if(R<0||Cc<0||R>=N||Cc>=N)continue;const k=R*N+Cc;if(!seen.has(k)&&L[R][Cc]=='.'){seen.add(k);q.push([R,Cc])}}}
+ for(let r=0;r<N;r++)for(let c=0;c<N;c++)if(L[r][c]=='.'&&!seen.has(r*N+c))out.add(r*N+c);return out});
+function isCut(r,c){if(!st.dh)return false;const q=st.q;const top=r<C,bot=r>C,lef=c<C,rig=c>C;return (q==0&&top&&lef)||(q==1&&top&&rig)||(q==2&&bot&&lef)||(q==3&&bot&&rig)}
+function eff(l,r,c){if(isCut(r,c))return '.';const ch=B[l][r][c];if(ch!='.')return ch;if(st.dh&&st.fl==l&&INT[l].has(r*N+c))return 'F';return '.'}
+function totals(){let R=0,O=0,F=0;for(let l=0;l<B.length;l++)for(let r=0;r<N;r++)for(let c=0;c<N;c++){const e=eff(l,r,c);if(e=='R')R++;else if(e=='O')O++;else if(e=='F')F++}
+ document.getElementById('tR').textContent=R;document.getElementById('tO').textContent=O;document.getElementById('tF').textContent=F;
+ document.getElementById('trF').hidden=!F;document.getElementById('tT').textContent=`果身合计 ${R+O} 块`+(F?`，楼板另加 ${F} 块`:'')+(st.dh?'（娃娃屋版）。':'。')}
+function save(){try{localStorage.setItem('applin_st',JSON.stringify(st))}catch(e){}}
+const g=document.getElementById('g');
+g.style.gridTemplateColumns=`repeat(${N},1fr)`;
+const cells=[];
+for(let r=0;r<N;r++)for(let c=0;c<N;c++){const d=document.createElement('div');d.className='c';d.dataset.k=r*N+c;
+ if(c%5==0&&c)d.classList.add('v5'); if(r%5==0&&r)d.classList.add('h5');
+ d.onclick=()=>tap(r,c);g.appendChild(d);cells.push(d)}
+function tap(r,c){const ch=eff(cur,r,c);if(ch=='.')return;const m=st.marks[cur]=st.marks[cur]||{};const k=r*N+c;if(m[k])delete m[k];else m[k]=1;save();draw()}
+function draw(){
+ const L=B[cur], below=cur>0?B[cur-1]:null, m=st.marks[cur]||{};
+ const gh=document.getElementById('gh').checked, hid=document.getElementById('hid').checked;
+ let o=0,rd=0,fl=0,dn=0;
+ cells.forEach((d,i)=>{const r=Math.floor(i/N),c=i%N,ch=L[r][c];
+  d.className='c'+(c%5==0&&c?' v5':'')+(r%5==0&&r?' h5':'');
+  const e=eff(cur,r,c);
+  if(e!='.'){d.classList.add(e);if(e=='O')o++;else if(e=='F')fl++;else rd++;if(m[i]){dn++;d.classList.add('done');if(hid)d.className='c'}}
+  else if(ch!='.'&&isCut(r,c)){d.classList.add('cut'+ch)}
+  else{if(gh&&below&&below[r][c]!='.')d.classList.add('ghost');else if(r==C||c==C)d.classList.add('ctr')}
+ });
+ document.getElementById('ln').textContent=cur+1;
+ document.getElementById('lhint').textContent=st.done[cur]?'已完成':(dn?`已放 ${dn}/${o+rd+fl}`:'');
+ document.getElementById('cnt').innerHTML=(rd?`<span><i class="sw" style="background:var(--R)"></i>红 ${rd}</span>`:'')+(o?`<span><i class="sw" style="background:var(--O)"></i>橙 ${o}</span>`:'')+(fl?`<span><i class="sw" style="background:#d9c7a3"></i>楼板 ${fl}</span>`:'')+`<span>共 ${o+rd+fl}</span>`;
+ document.getElementById('fin').textContent=st.done[cur]?'取消完成':'本层完成 ✓';
+ const nd=Object.keys(st.done).filter(k=>st.done[k]).length;
+ document.getElementById('pp').textContent=`${nd}/21 层`;document.getElementById('pb').style.width=(nd/21*100)+'%';
+ document.getElementById('dots').innerHTML=B.map((_,i)=>`<span data-i="${i}" class="${st.done[i]?'d':''} ${i==cur?'cur':''}">${i+1}</span>`).join('');
+ try{localStorage.setItem('applin_cur',cur)}catch(e){}
+ totals();
+}
+document.getElementById('dots').onclick=e=>{const i=e.target.dataset.i;if(i!=null){cur=+i;draw()}};
+document.getElementById('prev').onclick=()=>{if(cur>0){cur--;draw()}};
+document.getElementById('next').onclick=()=>{if(cur<20){cur++;draw()}};
+document.getElementById('gh').onchange=draw;document.getElementById('hid').onchange=draw;
+document.getElementById('fin').onclick=()=>{st.done[cur]=!st.done[cur];save();if(st.done[cur]&&cur<20)cur++;draw()};
+document.getElementById('clr').onclick=()=>{delete st.marks[cur];save();draw()};
+const dhEl=document.getElementById('dh'),flEl=document.getElementById('fl');
+flEl.innerHTML='<option value="-1">不加</option>'+B.map((_,i)=>INT[i].size?`<option value="${i}">第 ${i+1} 层</option>`:'').join('');
+function syncCtl(){dhEl.checked=st.dh;document.getElementById('dhopt').hidden=!st.dh;flEl.value=st.fl;document.querySelectorAll('#quad button').forEach(b=>b.classList.toggle('on',+b.dataset.q==st.q))}
+dhEl.onchange=()=>{st.dh=dhEl.checked;save();syncCtl();draw()};
+flEl.onchange=()=>{st.fl=+flEl.value;save();draw()};
+document.getElementById('quad').onclick=e=>{const q=e.target.dataset.q;if(q!=null){st.q=+q;save();syncCtl();draw()}};
+syncCtl();
+try{const c=+localStorage.getItem('applin_cur');if(c>=0&&c<21)cur=c}catch(e){}
+draw();
+// leaf
+const lg=document.getElementById('lg'),LW=LEAF[0].length,LH=LEAF.length;
+lg.style.gridTemplateColumns=`repeat(${LW},1fr)`;lg.style.aspectRatio=`${LW}/${LH}`;
+LEAF.forEach(row=>[...row].forEach(ch=>{const d=document.createElement('div');d.className='c'+(ch!='.'?' '+ch:'');lg.appendChild(d)}));
+// tabs
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x==b));['intro','body','leaf','mat'].forEach(id=>document.getElementById(id).hidden=id!=b.dataset.t)});
+</script></body></html>
